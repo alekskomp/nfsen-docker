@@ -1,10 +1,10 @@
 # nfsen in docker
 
-* debian 12
+* debian 13
 * nginx
 * php-fpm
-* [nfsen](https://github.com/phaag/nfsen) version: 1.3.11
-* [nfdump](https://github.com/phaag/nfdump) version: 1.7.1
+* [nfsen](https://github.com/phaag/nfsen) version: 1.3.12
+* [nfdump](https://github.com/phaag/nfdump) version: 1.7.5
 
 ## Run
 
